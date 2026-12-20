@@ -13,7 +13,7 @@ I'm interested in building enterprise applications, manufacturing systems, and b
 | Project | Description | Status |
 |---|---|---|
 | 📦 **ERP System** | Modular enterprise resource planning with inventory management and configurable features. | 🟢 Prototype |
-| 💊 **Pharma System** | Pharmaceutical management focused on operational records and traceability. | 🟡 In Development |
+| 💊 **Pharma System** | Pharmaceutical management focused on operational records and traceability. | ⚪ Planned |
 | 🏭 **MES System** | Manufacturing execution system for production tracking, work orders, and equipment management. | ⚪ Planned |
 
 ### 📚 Currently Learning
