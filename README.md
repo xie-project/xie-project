@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Peizhi 👋
 
-<!--
-**xie-project/xie-project** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Software Developer | Enterprise Applications & Manufacturing Systems**
 
-Here are some ideas to get you started:
+I'm interested in building enterprise applications, manufacturing systems, and business process automation solutions.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech Stack
+
+`Python` `TypeScript` `React` `SQL` `Git`
+
+### 📂 Projects
+
+| Project | Description | Status |
+|---|---|---|
+| 📦 **ERP System** | Modular enterprise resource planning with inventory management and configurable features. | 🟢 Prototype |
+| 💊 **Pharma System** | Pharmaceutical management focused on operational records and traceability. | 🟡 In Development |
+| 🏭 **MES System** | Manufacturing execution system for production tracking, work orders, and equipment management. | ⚪ Planned |
+
+### 📚 Currently Learning
+
+- Software architecture and modular design
+- Backend development and API integration
+- Database design and information security
+- Manufacturing and enterprise systems
+
